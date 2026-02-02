@@ -1,4 +1,4 @@
-const pokemon = "pikachu"; // teste depois: charizard, bulbasaur, squirtle
+const pokemon = "pikachu"; 
 
 fetch(`https://pokeapi.co/api/v2/pokemon/${pokemon}`)
   .then((response) => {
